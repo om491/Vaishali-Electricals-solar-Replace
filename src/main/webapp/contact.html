@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact Us | Vaishali Electricals</title>
+<link rel="icon" href="images/logo.png">
+
+<meta name="description" content="Get in touch with Vaishali Electricals for solar installation and electrical services in Pune.">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 50px;
+  background: rgba(0,0,0,0.85);
+  backdrop-filter: blur(8px);
+  position:sticky;
+  top:0;
+  z-index:999;
+}
+
+/* LOGO */
+.logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.logo img{
+  width:50px;
+  height:50px;
+  border-radius:50%;
+  object-fit:cover;
+}
+
+.brand h2{
+  margin:0;
+  font-size:18px;
+  color:white;
+}
+
+.brand span{
+  font-size:12px;
+  color:#00ffd5;
+}
+
+/* NAV */
+nav a{
+  margin-left:20px;
+  text-decoration:none;
+  color:white;
+  font-weight:500;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#00ffd5;
+}
+
+body{
+background:#f4f7fb;
+color:#1a1a1a;
+}
+
+/* HEADER */
+header{
+background:#000;
+color:white;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+header h2{
+font-size:18px;
+}
+
+/* MAIN LAYOUT */
+.wrapper{
+max-width:1100px;
+margin:50px auto;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+padding:20px;
+}
+
+/* LEFT INFO */
+.info{
+background:#0a2540;
+color:white;
+padding:30px;
+border-radius:12px;
+}
+
+.info h3{
+margin-bottom:20px;
+}
+
+.info p{
+margin-bottom:10px;
+font-size:14px;
+}
+
+.info i{
+margin-right:10px;
+color:#22c55e;
+}
+
+/* FORM */
+.form-box{
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.form-box h2{
+margin-bottom:20px;
+}
+
+.input-group{
+margin-bottom:15px;
+}
+
+input,textarea{
+width:100%;
+padding:12px;
+border:1px solid #ddd;
+border-radius:8px;
+font-size:14px;
+}
+
+textarea{
+height:100px;
+resize:none;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#0a2540;
+color:white;
+border:none;
+border-radius:8px;
+font-size:15px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#163d66;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+margin-top:40px;
+padding:20px;
+font-size:14px;
+color:#666;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+.wrapper{
+grid-template-columns:1fr;
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<div class="logo">
+  <img src="images/logo.jpeg" alt="Logo">
+  <div class="brand">
+    <h2>Vaishali Electricals</h2>
+    <span>Solar & Electrical Solutions</span>
+  </div>
+</div>
+
+<nav>
+  <a href="solarWeb.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<div class="wrapper">
+
+<!-- LEFT SIDE INFO -->
+<div class="info">
+<h3>Contact Information</h3>
+
+<p><i class="fa fa-map-marker-alt"></i> Manjari, Tal - Haveli,Dist - Pune, Maharashtra</p>
+<p><i class="fa fa-phone"></i>  9421498382 | 9422119914</p>
+<p><i class="fa fa-envelope"></i> vaishalielectricals77@gmail.com</p>
+
+<br>
+
+<p>✔ Solar Installation</p>
+<p>✔ Electrical Contractor</p>
+<p>✔ Government Subsidy Support</p>
+
+</div>
+
+<!-- FORM -->
+<div class="form-box">
+
+<h2>Send Us a Message</h2>
+
+<form action="ContactServlet" method="post">
+
+<div class="input-group">
+<input type="text" name="name" placeholder="Full Name" required>
+</div>
+
+<div class="input-group">
+<input type="email" name="email" placeholder="Email Address" required>
+</div>
+
+<div class="input-group">
+<input type="text" name="phone" placeholder="Phone Number" required>
+</div>
+
+<div class="input-group">
+<textarea name="message" placeholder="Write your message..."></textarea>
+</div>
+
+<button type="submit">
+<i class="fa fa-paper-plane"></i> Submit Inquiry
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 Vaishali Electricals · Pune ⚡
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Vaishali Electricals & Solar</title>
+<link rel="icon" href="images/logo.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link
+	href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+	rel="stylesheet">
+<link rel="stylesheet"
+	href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+	<nav class="navbar navbar-expand-lg navbar-dark sticky-top solar-navbar">
+		<div class="container-fluid px-3">
+			<a href="#" class="navbar-brand d-flex align-items-center"> <img
+				src="images/logo.jpeg" class="logo-img">
+				<div class="company-name">
+					<h5>Vaishali Electricals</h5>
+					<span> Solar & Electrical Solutions </span>
+				</div>
+			</a>
+			<button class="navbar-toggler" data-bs-toggle="collapse"
+				data-bs-target="#navbarMenu">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+			<div class="collapse navbar-collapse" id="navbarMenu">
+				<ul class="navbar-nav ms-auto align-items-lg-center">
+					<li class="nav-item"><a class="nav-link active" href="#">
+							Home </a></li>
+					<li class="nav-item"><a class="nav-link" href="#services">
+							Services </a></li>
+					<li class="nav-item"><a class="nav-link" href="#gallery">
+							Projects </a></li>
+					<li class="nav-item"><a class="nav-link" href="#calculator">
+							Solar Calculator </a></li>
+					<li class="nav-item"><a class="nav-link" href="#location">
+							Location </a></li>
+					<li class="nav-item"><a class="nav-link" href="#contact">
+							Contact </a></li>
+					<li class="nav-item"><a class="nav-link" href="aboutus.html">
+							About Us </a></li>
+					<li class="nav-item ms-lg-3"><a href="#contact"
+						class="btn quote-btn"> Get Quote <i
+							class="fa-solid fa-arrow-right"></i>
+					</a></li>
+				</ul>
+			</div>
+		</div>
+	</nav>
+	<section class="hero-carousel">
+		<div id="solarCarousel" class="carousel slide carousel-fade"
+			data-bs-ride="carousel">
+			<div class="carousel-indicators">
+				<button type="button" data-bs-target="#solarCarousel"
+					data-bs-slide-to="0" class="active"></button>
+				<button type="button" data-bs-target="#solarCarousel"
+					data-bs-slide-to="1"></button>
+				<button type="button" data-bs-target="#solarCarousel"
+					data-bs-slide-to="2"></button>
+				<button type="button" data-bs-target="#solarCarousel"
+					data-bs-slide-to="3"></button>
+				<button type="button" data-bs-target="#solarCarousel"
+					data-bs-slide-to="4"></button>
+			</div>
+			<div class="carousel-inner">
+				<div class="carousel-item active">
+					<img src="images/solar1.jpg" class="d-block w-100">
+				</div>
+				<div class="carousel-item">
+					<img src="images/electric1.jpeg" class="d-block w-100">
+				</div>
+				<div class="carousel-item">
+					<img src="images/solar2.jpg" class="d-block w-100">
+				</div>
+				<div class="carousel-item">
+					<img src="images/electric2.jpeg" class="d-block w-100">
+				</div>
+				<div class="carousel-item">
+					<img src="images/solar3.jpg" class="d-block w-100">
+				</div>
+			</div>
+			<button class="carousel-control-prev" type="button"
+				data-bs-target="#solarCarousel" data-bs-slide="prev">
+				<span class="carousel-control-prev-icon"></span>
+			</button>
+			<button class="carousel-control-next" type="button"
+				data-bs-target="#solarCarousel" data-bs-slide="next">
+				<span class="carousel-control-next-icon"></span>
+			</button>
+		</div>
+		<div class="hero-overlay"></div>
+		<div class="hero-content">
+			<h1>Solar & Electrical Solutions</h1>
+			<p>Powering Tomorrow With Clean Energy</p>
+			<div class="hero-buttons">
+				<a href="#contact" class="btn btn-warning"> Get Free
+					Consultation </a> <a href="#services" class="btn btn-outline-light">
+					Our Services </a>
+			</div>
+		</div>
+	</section>
+	<section id="services" class="services-section">
+		<div class="container">
+			<div class="section-title text-center">
+				<h6>OUR SERVICES</h6>
+				<h2>Complete Solar & Electrical Solutions</h2>
+				<p>Reliable energy solutions designed for homes, businesses and
+					industries.</p>
+			</div>
+			<div class="row g-4">
+				<div class="col-12 col-sm-6 col-lg-4">
+					<a href="onGridSystem.html?type=ongrid" class="service-card">
+						<div class="icon-box">
+							<i class="fa-solid fa-solar-panel"></i>
+						</div>
+						<h4>On Grid Solar System</h4>
+						<p>Reduce electricity bills with efficient grid connected
+							solar solutions.</p>
+					</a>
+				</div>
+				<div class="col-12 col-sm-6 col-lg-4">
+					<a href="offgrid.html?type=offgrid" class="service-card">
+						<div class="icon-box">
+							<i class="fa-solid fa-battery-full"></i>
+						</div>
+						<h4>Off Grid Solar System</h4>
+						<p>Independent solar power solutions with battery backup.</p>
+					</a>
+				</div>
+				<div class="col-12 col-sm-6 col-lg-4">
+					<a href="hybrid.html?type=hybrid" class="service-card">
+						<div class="icon-box">
+							<i class="fa-solid fa-bolt"></i>
+						</div>
+						<h4>Hybrid Solar System</h4>
+						<p>Smart combination of solar, battery and grid power.</p>
+					</a>
+				</div>
+				<div class="col-12 col-sm-6 col-lg-4">
+					<a href="capex-opex.html?type=capex" class="service-card">
+						<div class="icon-box">
+							<i class="fa-solid fa-chart-line"></i>
+						</div>
+						<h4>Solar Capex / Opex Services</h4>
+						<p>Flexible solar investment models for businesses.</p>
+					</a>
+				</div>
+				<div class="col-12 col-sm-6 col-lg-4">
+					<a href="govermentApproval.html?type=gov" class="service-card">
+						<div class="icon-box">
+							<i class="fa-solid fa-file-circle-check"></i>
+						</div>
+						<h4>Government Approval</h4>
+						<p>Complete solar documentation and approval assistance.</p>
+					</a>
+				</div>
+				<div class="col-12 col-sm-6 col-lg-4">
+					<a href="solarEducational.html?type=edu" class="service-card">
+						<div class="icon-box">
+							<i class="fa-solid fa-graduation-cap"></i>
+						</div>
+						<h4>Solar Educational Services</h4>
+						<p>Learn solar technology and energy management.</p>
+					</a>
+				</div>
+				<div class="col-12 col-sm-6 col-lg-4">
+					<a href="electricalcontract.html?type=contractor"
+						class="service-card">
+						<div class="icon-box">
+							<i class="fa-solid fa-screwdriver-wrench"></i>
+						</div>
+						<h4>Electrical Contractor</h4>
+						<p>Professional electrical installation services.</p>
+					</a>
+				</div>
+				<div class="col-12 col-sm-6 col-lg-4">
+					<a href="electricalservices.html?type=electrical"
+						class="service-card">
+						<div class="icon-box">
+							<i class="fa-solid fa-plug-circle-check"></i>
+						</div>
+						<h4>Electrical Services</h4>
+						<p>Complete residential and commercial electrical solutions.</p>
+					</a>
+				</div>
+				<div class="col-12 col-sm-6 col-lg-4">
+					<a href="industrialElectrification.html?type=industrial"
+						class="service-card">
+						<div class="icon-box">
+							<i class="fa-solid fa-industry"></i>
+						</div>
+						<h4>Industrial Electrification</h4>
+						<p>Advanced electrical solutions for industries.</p>
+					</a>
+				</div>
+				<div class="col-12 col-sm-6 col-lg-4">
+					<a href="ht-lt.html?type=htlt" class="service-card">
+						<div class="icon-box">
+							<i class="fa-solid fa-tower-broadcast"></i>
+						</div>
+						<h4>HT / LT Services</h4>
+						<p>High tension and low tension electrical services.</p>
+					</a>
+				</div>
+				<div class="col-12 col-sm-6 col-lg-4">
+					<a href="Commercial.html?type=commercial" class="service-card">
+						<div class="icon-box">
+							<i class="fa-solid fa-building"></i>
+						</div>
+						<h4>Commercial & Residential</h4>
+						<p>Complete electrical solutions for every property.</p>
+					</a>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section id="gallery" class="project-section">
+		<div class="container">
+			<div class="section-title text-center">
+				<h6>OUR PROJECTS</h6>
+				<h2>Our Completed Work</h2>
+				<p>Explore our solar and electrical installation projects.</p>
+			</div>
+			<div class="row g-4 project-gallery">
+				<div class="col-12 col-sm-6 col-lg-4">
+					<div class="project-card">
+						<img src="images/electric1.jpeg">
+						<div class="project-overlay">
+							<h4>Industrial Electrical Work</h4>
+							<p>Professional electrical installation</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-12 col-sm-6 col-lg-4">
+					<div class="project-card">
+						<img src="images/electric2.jpeg">
+						<div class="project-overlay">
+							<h4>Solar Installation</h4>
+							<p>Efficient solar power solutions</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-12 col-sm-6 col-lg-4">
+					<div class="project-card">
+						<img src="images/electric7.jpeg">
+						<div class="project-overlay">
+							<h4>Commercial Project</h4>
+							<p>Reliable commercial electrification</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-12 col-sm-6 col-lg-4">
+					<div class="project-card">
+						<img src="images/electric3.jpeg">
+						<div class="project-overlay">
+							<h4>Electrical Maintenance</h4>
+							<p>Safe and quality services</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-12 col-sm-6 col-lg-4">
+					<div class="project-card">
+						<img src="images/electric4.jpeg">
+						<div class="project-overlay">
+							<h4>Solar Power Plant</h4>
+							<p>Clean renewable energy</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-12 col-sm-6 col-lg-4">
+					<div class="project-card">
+						<img src="images/electric5.jpeg">
+						<div class="project-overlay">
+							<h4>Residential Project</h4>
+							<p>Smart home energy solutions</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section id="our-sites" class="sites-section">
+		<div class="container">
+			<div class="section-title text-center">
+				<h6>OUR SITES</h6>
+				<h2>Our Solar Installation Sites</h2>
+				<p>Successful solar and electrical projects completed by us.</p>
+			</div>
+			<div id="siteCarousel" class="carousel slide carousel-fade"
+				data-bs-ride="carousel" data-bs-interval="2500">
+				<div class="carousel-inner">
+					<div class="carousel-item active">
+						<div class="row g-4">
+							<div class="col-lg-4 col-md-6 col-12">
+								<div class="site-card">
+									<img src="images/proj1.jpeg">
+								</div>
+							</div>
+							<div class="col-lg-4 col-md-6 d-none d-md-block">
+								<div class="site-card">
+									<img src="images/proj2.jpeg">
+								</div>
+							</div>
+							<div class="col-lg-4 d-none d-lg-block">
+								<div class="site-card">
+									<img src="images/proj3.jpeg">
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="carousel-item">
+						<div class="row g-4">
+							<div class="col-lg-4 col-md-6 col-12">
+								<div class="site-card">
+									<img src="images/proj4.jpeg">
+								</div>
+							</div>
+							<div class="col-lg-4 col-md-6 d-none d-md-block">
+								<div class="site-card">
+									<img src="images/proj5.jpeg">
+								</div>
+							</div>
+							<div class="col-lg-4 d-none d-lg-block">
+								<div class="site-card">
+									<img src="images/proj6.jpeg">
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="carousel-item">
+						<div class="row g-4">
+							<div class="col-lg-4 col-md-6 col-12">
+								<div class="site-card">
+									<img src="images/proj7.jpeg">
+								</div>
+							</div>
+							<div class="col-lg-4 col-md-6 d-none d-md-block">
+								<div class="site-card">
+									<img src="images/proj8.jpeg">
+								</div>
+							</div>
+							<div class="col-lg-4 d-none d-lg-block">
+								<div class="site-card">
+									<img src="images/proj9.jpeg">
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<button class="carousel-control-prev" type="button"
+					data-bs-target="#siteCarousel" data-bs-slide="prev">
+					<span class="carousel-control-prev-icon"></span>
+				</button>
+				<button class="carousel-control-next" type="button"
+					data-bs-target="#siteCarousel" data-bs-slide="next">
+					<span class="carousel-control-next-icon"></span>
+
+				</button>
+			</div>
+		</div>
+	</section>
+	<section id="our-clients" class="clients-section">
+		<div class="container">
+			<div class="section-heading text-center">
+
+				<h6>OUR CLIENTS</h6>
+
+				<h2>Trusted By Our Valuable Clients</h2>
+
+				<p>Building strong relationships through quality solar and
+					electrical solutions.</p>
+			</div>
+			<div class="client-wrapper">
+				<div class="client-track">
+					<div class="client-box">
+						<img src="images/client1.jpeg">
+					</div>
+					<div class="client-box">
+						<img src="images/client2.jpeg">
+					</div>
+					<div class="client-box">
+						<img src="images/client3.jpeg">
+					</div>
+					<div class="client-box">
+						<img src="images/client4.jpeg">
+					</div>
+					<div class="client-box">
+						<img src="images/client5.jpeg">
+					</div>
+					<div class="client-box">
+						<img src="images/client6.jpeg">
+					</div>
+
+					<!-- Duplicate -->
+					<div class="client-box">
+						<img src="images/client1.jpeg">
+					</div>
+					<div class="client-box">
+						<img src="images/client2.jpeg">
+					</div>
+					<div class="client-box">
+						<img src="images/client3.jpeg">
+					</div>
+					<div class="client-box">
+						<img src="images/client4.jpeg">
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="stats-section">
+		<div class="container">
+			<div class="row g-4 justify-content-center">
+				<div class="col-12 col-sm-6 col-lg-3">
+					<div class="stat-card">
+						<div class="stat-icon">
+							<i class="fa-solid fa-users"></i>
+						</div>
+						<h2 class="counter" data-target="500">0</h2>
+						<h5>Happy Customers</h5>
+					</div>
+				</div>
+				<div class="col-12 col-sm-6 col-lg-3">
+					<div class="stat-card">
+						<div class="stat-icon">
+							<i class="fa-solid fa-solar-panel"></i>
+						</div>
+						<h2 class="counter" data-target="500">0</h2>
+						<h5>KW Installed</h5>
+					</div>
+				</div>
+				<div class="col-12 col-sm-6 col-lg-3">
+					<div class="stat-card">
+						<div class="stat-icon">
+							<i class="fa-solid fa-house-circle-check"></i>
+						</div>
+						<h2 class="counter" data-target="300">0</h2>
+						<h5>Solar Projects</h5>
+					</div>
+				</div>
+				<div class="col-12 col-sm-6 col-lg-3">
+
+					<div class="stat-card">
+						<div class="stat-icon">
+							<i class="fa-solid fa-star"></i>
+						</div>
+						<h2 class="counter" data-target="100">0</h2>
+						<h5>Customer Satisfaction</h5>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section id="calculator" class="calculator-section">
+    <div class="container">
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6">
+                <div class="calculator-content">
+                    <h6>SOLAR CALCULATOR</h6>
+                    <h2>Calculate Your Solar Plant Capacity</h2>
+                    <p>Know your approximate solar requirement according to your
+                        roof area and start saving electricity costs.</p>
+
+                    <div class="solar-points">
+                        <div><i class="fa-solid fa-circle-check"></i> Reduce Electricity Bills</div>
+                        <div><i class="fa-solid fa-circle-check"></i> Clean Renewable Energy</div>
+                        <div><i class="fa-solid fa-circle-check"></i> Government Subsidy Support</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="calculator-box">
+
+                    <div class="calculator-icon">
+                        <i class="fa-solid fa-solar-panel"></i>
+                    </div>
+
+                    <h3>Solar Calculator</h3>
+
+                    <input type="number"
+                           id="roof"
+                           class="form-control"
+                           placeholder="Enter Roof Area">
+
+                    <select id="unit" class="form-select">
+                        <option value="sqft">Square Feet</option>
+                        <option value="sqm">Square Meter</option>
+                    </select>
+
+                    <button onclick="calc()" class="calculate-btn">
+                        Calculate Now
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                    <h4 id="result" class="mt-3"></h4>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+	<section id="location" class="location-section">
+		<div class="container">
+			<div class="section-title text-center">
+				<h6>OUR LOCATION</h6>
+				<h2>Visit Our Office</h2>
+				<p>We are always ready to provide the best solar and electrical
+					solutions.</p>
+			</div>
+			<div class="row g-4 align-items-stretch">
+				<div class="col-12 col-lg-7">
+					<div class="map-box">
+						<iframe
+							src="https://www.google.com/maps?q=vaishali%20electricals%20and%20solar%20manjari%20pune&output=embed"
+							loading="lazy"> </iframe>
+					</div>
+				</div>
+				<div class="col-12 col-lg-5">
+					<div class="location-card">
+						<div class="location-icon">
+							<i class="fa-solid fa-location-dot"></i>
+						</div>
+						<h3>Vaishali Electricals</h3>
+
+						<p class="address">Namovastu Heights, Near Manjari Railway
+							Station, Manjari BK, Pune - 412307</p>
+						<div class="contact-info">
+							<div>
+								<i class="fa-solid fa-phone"></i> <a href="tel:+919421498382">
+									+91 9421498382 </a>
+							</div>
+							<div>
+								<i class="fa-solid fa-envelope"></i> <span>
+									info@vaishalielectricals.com </span>
+							</div>
+							<div>
+								<i class="fa-solid fa-clock"></i> <span> Mon - Sat : 9 AM
+									- 7 PM </span>
+							</div>
+						</div>
+						<a href="#contact" class="location-btn"> Get Direction <i
+							class="fa-solid fa-arrow-right"></i>
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section id="contact" class="contact-section">
+		<div class="container">
+			<div class="section-title text-center">
+				<h6>CONTACT US</h6>
+				<h2>Get In Touch With Us</h2>
+				<p>Have a solar or electrical requirement? Contact our experts
+					today.</p>
+			</div>
+			<div class="row g-4 align-items-center">
+				<div class="col-lg-5">
+					<div class="contact-info-box">
+						<h3>Let's Power Your Future With Solar Energy</h3>
+						<p>We provide complete solar installation and electrical
+							solutions for residential, commercial and industrial projects.</p>
+						<div class="contact-item">
+							<div class="contact-icon">
+								<i class="fa-solid fa-phone"></i>
+							</div>
+							<div>
+								<h5>Call Us</h5>
+								<p>+91 9421498382</p>
+							</div>
+						</div>
+						<div class="contact-item">
+							<div class="contact-icon">
+								<i class="fa-solid fa-envelope"></i>
+							</div>
+							<div>
+								<h5>Email Us</h5>
+								<p>info@vaishalielectricals.com</p>
+							</div>
+						</div>
+
+						<div class="contact-item">
+							<div class="contact-icon">
+								<i class="fa-solid fa-location-dot"></i>
+							</div>
+							<div>
+								<h5>Address</h5>
+								<p>Manjari BK, Pune</p>
+							</div>
+						</div>
+						<a href="https://wa.me/919421498382?text=Hi Vaishali electricals and Solar."
+						   class="whatsapp-btn"
+						   target="_blank">
+						    <i class="fa-brands fa-whatsapp"></i> Chat On WhatsApp
+						</a>
+					</div>
+				</div>
+				<div class="col-lg-7">
+					<div class="contact-form-box">
+						<form>
+							<div class="row g-3">
+								<div class="col-md-6">
+									<input type="text" name="name" class="form-control"
+										placeholder="Your Name">
+								</div>
+								<div class="col-md-6">
+									<input type="number" name="number" class="form-control"
+										placeholder="Mobile Number">
+								</div>
+								<div class="col-12">
+									<input type="email" name="email" class="form-control"
+										placeholder="Email Address">
+								</div>
+								<div class="col-12">
+									<textarea name="message" class="form-control"
+										placeholder="Your Message"></textarea>
+								</div>
+								<div class="col-12">
+									<button type="submit" class="send-btn">
+										Send Message <i class="fa-solid fa-paper-plane"></i>
+									</button>
+								</div>
+							</div>
+						</form>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<footer class="footer-section">
+		<div class="container">
+			<div class="row g-4">
+				<div class="col-lg-4 col-md-6">
+					<div class="footer-box">
+						<div class="footer-logo">
+							<img src="images/logo.jpeg">
+							<h3>Vaishali Electricals</h3>
+						</div>
+						<p>Providing reliable solar and electrical solutions for
+							residential, commercial and industrial projects.</p>
+						<div class="social-icons">
+							<a href="#"> <i class="fa-brands fa-facebook-f"></i>
+							</a> <a href="#"> <i class="fa-brands fa-instagram"></i>
+							</a> <a href="#"> <i class="fa-brands fa-linkedin-in"></i>
+							</a> <a href="#"> <i class="fa-brands fa-youtube"></i>
+							</a>
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-2 col-md-6">
+					<div class="footer-box">
+						<h4>Quick Links</h4>
+						<ul>
+							<li><a href="#"> Home </a></li>
+							<li><a href="#services"> Services </a></li>
+							<li><a href="#gallery"> Projects </a></li>
+							<li><a href="#contact"> Contact </a></li>
+							<li><a href="aboutus.html"> About Us </a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-lg-3 col-md-6">
+					<div class="footer-box">
+						<h4>Our Services</h4>
+						<ul>
+							<li>On Grid Solar</li>
+							<li>Off Grid Solar</li>
+							<li>Hybrid Solar</li>
+							<li>Electrical Services</li>
+							<li>Industrial Electrification</li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-lg-3 col-md-6">
+					<div class="footer-box">
+						<h4>Contact Us</h4>
+						<div class="footer-contact">
+							<p>
+								<i class="fa-solid fa-location-dot"></i> Manjari BK, Pune
+							</p>
+							<p>
+								<i class="fa-solid fa-phone"></i> +91 9421498382
+							</p>
+							<p>
+								<i class="fa-solid fa-envelope"></i>
+
+								info@vaishalielectricals.com
+							</p>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="footer-bottom">
+				<p>© 2026 Vaishali Electricals. All Rights Reserved.</p>
+			</div>
+		</div>
+	</footer>
+	<script
+		src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+	<script>
+document.querySelectorAll(".nav-link")
+.forEach(link=>{
+
+link.addEventListener("click",()=>{
+let menu=document.querySelector(".navbar-collapse");
+let bsCollapse=new bootstrap.Collapse(menu,{
+toggle:false
+});
+
+bsCollapse.hide();
+});
+});
+
+const siteCarousel = document.querySelector('#siteCarousel');
+
+new bootstrap.Carousel(siteCarousel,{
+
+interval:2500,
+ride:'carousel',
+pause:false,
+wrap:true
+
+});
+
+function calc() {
+
+    let area = parseFloat(document.getElementById("roof").value);
+    let unit = document.getElementById("unit").value;
+
+    if(area <= 0 || isNaN(area)){
+        document.getElementById("result").innerHTML="Please enter valid area";
+        return;
+    }
+
+    if(unit=="sqm"){
+        area = area * 10.764;
+    }
+
+    let capacity = (area/100).toFixed(2);
+
+    document.getElementById("result").innerHTML =
+    "Estimated Capacity : <b>"+capacity+" kW</b>";
+}
+</script>
+</body>
+
+</html>
